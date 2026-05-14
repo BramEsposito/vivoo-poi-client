@@ -1,0 +1,11 @@
+
+composer.lock
+vendor/
+
+# IDE / editor
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
